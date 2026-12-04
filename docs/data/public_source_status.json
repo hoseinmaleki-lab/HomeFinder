@@ -79,7 +79,7 @@
       "name": "Lisa Yakulis",
       "state": "unavailable",
       "count": 0,
-      "reason": "Not fetched: robots.txt access forbidden",
+      "reason": "Not fetched: robots.txt unavailable (202); fail closed",
       "checked_at": "2026-12-04"
     },
     {
