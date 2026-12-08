@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-12-08",
   "source_count": 30,
-  "listing_count": 5,
+  "listing_count": 4,
   "sources": [
     {
       "name": "Bentley Homes",
@@ -12,7 +12,7 @@
     {
       "name": "Robin Gordon Group",
       "state": "checked",
-      "count": 2,
+      "count": 1,
       "checked_at": "2026-12-08"
     },
     {
@@ -165,7 +165,7 @@
       "name": "Duffy Real Estate",
       "state": "unavailable",
       "count": 0,
-      "reason": "Not fetched: robots.txt access forbidden",
+      "reason": "403 Client Error: FORBIDDEN for url: https://www.duffyrealestate.com/",
       "checked_at": "2026-12-08"
     },
     {
