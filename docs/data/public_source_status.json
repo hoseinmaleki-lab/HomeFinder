@@ -165,7 +165,7 @@
       "name": "Duffy Real Estate",
       "state": "unavailable",
       "count": 0,
-      "reason": "403 Client Error: FORBIDDEN for url: https://www.duffyrealestate.com/shared/human/pow.php?return=https%3A%2F%2Fwww.duffyrealestate.com%2F",
+      "reason": "403 Client Error: FORBIDDEN for url: https://www.duffyrealestate.com/",
       "checked_at": "2026-12-16"
     },
     {
