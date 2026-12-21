@@ -90,9 +90,8 @@
     },
     {
       "name": "Jordan Wiener Team",
-      "state": "unavailable",
+      "state": "checked",
       "count": 0,
-      "reason": "Not fetched: robots.txt access forbidden",
       "checked_at": "2026-12-21"
     },
     {
@@ -158,9 +157,8 @@
     },
     {
       "name": "Brett Furman Group",
-      "state": "unavailable",
+      "state": "checked",
       "count": 0,
-      "reason": "403 Client Error: Forbidden for url: https://brettfurman.com/",
       "checked_at": "2026-12-21"
     },
     {
