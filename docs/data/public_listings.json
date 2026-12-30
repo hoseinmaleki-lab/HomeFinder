@@ -37,5 +37,18 @@
     "url": "https://www.bentleyhomes.com/available-homes/718-south-waterloo-road/",
     "checked_at": "2026-12-30",
     "data_origin": "public_website"
+  },
+  {
+    "address": "10 Laurel Circle",
+    "city": "Malvern",
+    "price": 2599900,
+    "sqft": 4448,
+    "beds": null,
+    "baths": null,
+    "status": "Available (builder)",
+    "source": "Bentley Homes",
+    "url": "https://www.bentleyhomes.com/available-homes/10-laurel-circle/",
+    "checked_at": "2026-12-30",
+    "data_origin": "public_website"
   }
 ]
